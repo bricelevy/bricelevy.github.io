@@ -9,7 +9,7 @@ permalink: /taichi4dancers/
 <br/>
 Taichi for Dancers is a project by [Paz Moreno](https://www.pazmoreno.com/about-contact) and [Brice Levy](/apropos) for dancers and other performing and body arts professionals (theater, circus, etc.) that combines the practice of Tai Chi Chuan with contemporary dance.
 <br/><br/>
-It is a series of workshops exploring some of the founding principles of Tai Chi Chuan through codified Tai Chi Chuan movements and exercises, then transposed into a dance/performance context. Both solo and partner work are covered.
+It is a series of workshops exploring some of the founding principles of Tai Chi Chuan through codified Tai Chi Chuan movements and exercises, and further investigating these principles through the language of dance and guided improvisation. Both solo and partner work are covered.
 <br/>
 Some of the principles covered :
 - verticality
@@ -29,4 +29,4 @@ Some of the principles covered :
 - March 6 & 7 2027, 11:00 - 14:00, Location TBD
 -->
 
-If you are interested in the project, either as a participant or to schedule it at your venue, please let us know by email. : [contact@wuji.be](mailto:contact@wuji.be)
+If you are interested in the project, either as a participant or to schedule it at your venue, please let us know by email : [pazmoreno.contact@gmail.com](mailto:pazmoreno.contact@gmail.com) or [contact@wuji.be](mailto:contact@wuji.be)
