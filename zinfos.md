@@ -21,7 +21,7 @@ Le prix des cours est de 18€ à l'unité, et 140€ pour une carte de 10 cours
 Le premier cours est un cours de découverte, donc gratuit.<br/>
 
 ## Mix & Move: Cherry Pickers Saturday, Samedi 7/11/2026
-Une journée de workshops à la carte avec Taichi chuan, Capoeira, Contact improvisation, Somatic dance & Yoga Thai Massage
+Une journée de workshops à la carte avec Taichi chuan, Capoeira, Contact improvisation, Somatic dance & Yoga Thai Massage<br/>
 [Infos et inscription](https://brussels.fusion-circus.com/fair-events/mix-and-move/)
 <br/>
 [Evénement FB](https://fb.me/e/7GwAFHGHM)<br/>
