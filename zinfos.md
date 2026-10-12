@@ -7,8 +7,6 @@ permalink: /infos/
 <br/>
 ## Cours hebdomadaires
 
-### Reprise des cours le vendredi 4 septembre 2026
-
 Les cours ont lieu les mardis et vendredis soir à Saint-Gilles :<br/>
 - Mardi de 20h à 21h30, La  Tortue à Plumes : Rue André Hennebicq 43 - Qi Gong & Taichi Chuan
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2520.211164145187!2d4.332826776888637!3d50.827252460161525!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3c54563118629%3A0x2342029fb2afa6b6!2sLa%20tortue%20%C3%A0%20plumes!5e0!3m2!1sfr!2sbe!4v1770027235598!5m2!1sfr!2sbe" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -22,10 +20,17 @@ Les cours ont lieu les mardis et vendredis soir à Saint-Gilles :<br/>
 Le prix des cours est de 18€ à l'unité, et 140€ pour une carte de 10 cours.<br/>
 Le premier cours est un cours de découverte, donc gratuit.<br/>
 
-## From Taichi into Dance, avec [Agnieszka](https://fusion-circus.com/about/agnieszka-pietruczuk/), Samedi 22/08/2026
-Un workshop combinant découverte du taichi et danse au parc du cinquantenaire, à prix libre de 5€ à 20€.<br/>
-[Infos et inscription](https://fusion-circus.com/events/from-tai-chi-into-dance/)<br/>
-[Evénement FB](https://fb.me/e/78Zo6b7mp)<br/>
+## Mix & Move: Cherry Pickers Saturday, Samedi 7/11/2026
+Une journée de workshops à la carte avec Taichi chuan, Capoeira, Contact improvisation, Somatic dance & Yoga Thai Massage
+[Infos et inscription](https://brussels.fusion-circus.com/fair-events/mix-and-move/)
+<br/>
+[Evénement FB](https://fb.me/e/7GwAFHGHM)<br/>
+
+## From Taichi into Dance, avec [Agnieszka](https://fusion-circus.com/about/agnieszka-pietruczuk/), Dimanche 8/11/2026
+Un workshop combinant découverte du taichi et danse au studio Joji.<br/>
+[Infos et inscription](https://brussels.fusion-circus.com/fair-events/from-tai-chi-into-dance-qualities-of-movement/)
+<br/>
+[Evénement FB](https://fb.me/e/7A94RyxF6)<br/>
 
 <!--
 ## Cours de Tai Chi / Qi Gong au parc cet été 2026
