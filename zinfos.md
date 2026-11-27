@@ -7,13 +7,13 @@ permalink: /infos/
 <br/>
 ## Cours hebdomadaires
 
-### ATTENTION ! Le cours de ce soir (vendredi 23/10) est annulé !
+### ATTENTION ! Le cours de ce soir (vendredi 27/11) est annulé !
 
 Les cours ont lieu les mardis et vendredis soir à Saint-Gilles :<br/>
 - Mardi de 20h à 21h30, La  Tortue à Plumes : Rue André Hennebicq 43 - Qi Gong & Taichi Chuan
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2520.211164145187!2d4.332826776888637!3d50.827252460161525!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3c54563118629%3A0x2342029fb2afa6b6!2sLa%20tortue%20%C3%A0%20plumes!5e0!3m2!1sfr!2sbe!4v1770027235598!5m2!1sfr!2sbe" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 <br />
-- Les vendredis 18/09, 02/10, 16/10, 30/10, 13/11, 27/11 et 11/12 2026, de 18h à 19h30, à Yogasala : Avenue Ducpétiaux 133A - Qi Gong & Taichi Chuan
+- Les vendredis 18/09, 02/10, 16/10, 30/10, 13/11 et 11/12 2026, de 18h à 19h30, à Yogasala : Avenue Ducpétiaux 133A - Qi Gong & Taichi Chuan
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2520.4748155050597!2d4.3428059768883704!3d50.822368460514895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3c45c7e8ce679%3A0x5a210e0582cfd050!2sYogasala!5e0!3m2!1sfr!2sbe!4v1789312228632!5m2!1sfr!2sbe" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 - Les autres vendredis de 18h00 à 19h30, au Joji INC studio : Rue de la glacière 18 - Qi Gong & Taichi Chuan
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2520.4721218624245!2d4.3486306768884075!3d50.822418360511385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3c58151f7402f%3A0xac11343b1830c08a!2sStudio%20JOJI%20INC!5e0!3m2!1sfr!2sbe!4v1770026999594!5m2!1sfr!2sbe" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><br/>
